@@ -1,6 +1,8 @@
 # HV Battery Case
 
 - `original/` – Originaldateien (Gehäuse, Deckel)
-- `repariert/` – reparierte Versionen: alle Einzelkörper verschmolzen, Löcher geschlossen, kaputte Dreiecke entfernt, auf Z = 0 gesetzt. Maße unverändert.
-
-Hinweis Deckel: Ein kleiner Steg (3 × 12 × 1,2 mm) hängt frei in der Luft und ist mit nichts verbunden – im Modell löschen/anbinden oder mit Stützen drucken.
+- `repariert/` – reparierte Versionen, Maße unverändert:
+  - alle Einzelkörper zu einem geschlossenen Körper verschmolzen
+  - offene Stellen geschlossen (Unterseite der Endleiste am Gehäuse, Kabelenden und Aufbau-Unterseiten am Deckel)
+  - kaputte Dreiecke ohne Fläche entfernt
+  - auf Z = 0 gesetzt (der Deckel lag vorher bei Z = 31,4 mm in der Luft)
