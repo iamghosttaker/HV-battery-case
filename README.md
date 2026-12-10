@@ -9,5 +9,5 @@
 
 ## Änderungen am Deckel (Wunsch Sebastian)
 - die 3 Streben auf den Kabeln entfernt
-- Kabel laufen jetzt gerade und waagrecht vom Anschluss am Kasten zum Rand, eng nebeneinander (5,2 mm Mitte zu Mitte), die beiden Stecker am Deckelende berühren sich
-- quadratischer Anschlussblock mit Zapfen durch einen ovalen Stecker ersetzt (9 × 14 mm, 5 mm hoch), direkt an der Kastenkante, wo die Kabel reingehen
+- Kabel laufen gerade, waagrecht und genau mittig im Deckel vom Anschluss am Kasten zum Rand, eng nebeneinander (5,2 mm Mitte zu Mitte), die beiden Stecker am Deckelende berühren sich
+- quadratischer Anschlussblock mit Zapfen durch einen ovalen Stecker ersetzt (8 × 11 mm, 2,5 mm hoch, mittig, niedriger als die beiden Quadrate), direkt an der Kastenkante, wo die Kabel reingehen
