@@ -6,3 +6,7 @@
   - offene Stellen geschlossen (Unterseite der Endleiste am Gehäuse, Kabelenden und Aufbau-Unterseiten am Deckel)
   - kaputte Dreiecke ohne Fläche entfernt
   - auf Z = 0 gesetzt (der Deckel lag vorher bei Z = 31,4 mm in der Luft)
+
+## Änderungen am Deckel (Wunsch Sebastian)
+- die 3 Streben auf den Kabeln entfernt
+- Kabel laufen jetzt gerade und waagrecht vom Anschluss am Kasten zum Rand; die beiden Stecker sind dafür nach unten auf die Höhe vom Anschluss gewandert
